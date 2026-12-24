@@ -1,8 +1,10 @@
 # Bintang
 
-### Laravel Developer · Fullstack Developer
+### Software Developer | Laravel & Fullstack Development
 
 Building practical applications, exploring technologies, and continuously improving as a software developer.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Noireaa-181717?style=flat-square&logo=github)](https://github.com/Noireaa)
 
 ---
 
@@ -14,7 +16,7 @@ Currently working at **PT RAS**, contributing to internal business application d
 
 My interests include backend development, database management, application optimization, and writing maintainable code.
 
-- 💼 Currently working as a Developer at PT RAS.
+- 💼 Currently working at PT RAS.
 - ⚙️ Focused on Laravel and PHP development.
 - 🗄️ Interested in database management and optimization.
 - 📚 Continuously learning software engineering practices.
@@ -56,9 +58,14 @@ A personal offline library application concept focused on a clean reading experi
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Noireaa&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Noireaa&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noireaa&layout=compact&theme=github_dark&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Noireaa&layout=compact&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Noireaa&theme=github-dark-blue&hide_border=true" />
+</p>
 
 ---
 
@@ -69,12 +76,6 @@ A personal offline library application concept focused on a clean reading experi
 - Software architecture
 - Clean code principles
 - Building maintainable applications
-
----
-
-## Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Noireaa)
 
 ---
 
